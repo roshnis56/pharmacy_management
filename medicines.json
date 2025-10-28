@@ -1,0 +1,82 @@
+[
+  {
+    "medicineId": 101,
+    "medicineName": "Paracetamol",
+    "category": "Tablet",
+    "price": 25.0,
+    "stockQty": 200,
+    "expiryDate": "2026-05-15"
+  },
+  {
+    "medicineId": 102,
+    "medicineName": "Amoxicillin",
+    "category": "Capsule",
+    "price": 120.0,
+    "stockQty": 150,
+    "expiryDate": "2024-11-30"
+  },
+  {
+    "medicineId": 103,
+    "medicineName": "Cetirizine",
+    "category": "Tablet",
+    "price": 30.0,
+    "stockQty": 180,
+    "expiryDate": "2027-01-12"
+  },
+  {
+    "medicineId": 104,
+    "medicineName": "Insulin",
+    "category": "Injection",
+    "price": 550.0,
+    "stockQty": 80,
+    "expiryDate": "2025-03-20"
+  },
+  {
+    "medicineId": 105,
+    "medicineName": "Cough Syrup",
+    "category": "Syrup",
+    "price": 90.0,
+    "stockQty": 60,
+    "expiryDate": "2024-10-05"
+  },
+  {
+    "medicineId": 106,
+    "medicineName": "Vitamin D",
+    "category": "Tablet",
+    "price": 75.0,
+    "stockQty": 100,
+    "expiryDate": "2026-09-25"
+  },
+  {
+    "medicineId": 107,
+    "medicineName": "Azithromycin",
+    "category": "Tablet",
+    "price": 150.0,
+    "stockQty": 50,
+    "expiryDate": "2025-07-18"
+  },
+  {
+    "medicineId": 108,
+    "medicineName": "ORS Solution",
+    "category": "Sachet",
+    "price": 15.0,
+    "stockQty": 300,
+    "expiryDate": "2025-12-01"
+  },
+  {
+    "medicineId": 109,
+    "medicineName": "Pain Relief Gel",
+    "category": "Gel",
+    "price": 180.0,
+    "stockQty": 40,
+    "expiryDate": "2026-01-05"
+  },
+  {
+    "medicineId": 110,
+    "medicineName": "Metformin",
+    "category": "Tablet",
+    "price": 95.0,
+    "stockQty": 120,
+    "expiryDate": "2025-08-14"
+  }
+]
